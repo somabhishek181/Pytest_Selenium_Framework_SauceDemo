@@ -48,7 +48,7 @@ Pytest_Selenium_Framework_SauceDemo/
 ├── reports/                  # HTML reports and failure screenshots
 ├── conftest.py               # Browser and logout fixtures; reporting hook
 ├── pytest.ini                # Test discovery, markers, and logging
-├── requirements.txt
+├── requirements.txt          # Framework required files or packages
 └── README.md
 ```
 
