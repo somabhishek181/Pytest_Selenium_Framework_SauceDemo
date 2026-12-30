@@ -40,7 +40,6 @@ pipeline {
                     -m %TEST_SUITE% ^
                     -n 3 ^
                     -v ^
-                    --headless ^
                     --html=reports\\automation_report.html ^
                     --self-contained-html ^
                     --junitxml=reports\\junit.xml
